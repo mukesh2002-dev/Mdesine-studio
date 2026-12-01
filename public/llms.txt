@@ -11,30 +11,30 @@
 - Service areas: Patna, Madhubani, Darbhanga, Khajauli, Rajnagar, and the wider Mithila region of Bihar
 - Phone: +91 85870 08925, +91 70117 33185
 - Email: ar.mahesh118@gmail.com
-- Website: https://mdesinestudio.com
+- Website: https://www.mdesignarchitect.in
 
 ## Main pages
 
-- [Home](https://mdesinestudio.com/): studio overview, services, featured projects, FAQs
-- [About](https://mdesinestudio.com/about): the architect, studio history and approach
-- [Services](https://mdesinestudio.com/services): all ten design and construction services
-- [Projects](https://mdesinestudio.com/projects): completed residential, commercial and institutional work
-- [Gallery](https://mdesinestudio.com/gallery): project photography and 3D visualisations
-- [Blog](https://mdesinestudio.com/blog): articles on architecture, interiors and construction in Bihar
-- [Contact](https://mdesinestudio.com/contact): consultation request, phone, email and office address
+- [Home](https://www.mdesignarchitect.in/): studio overview, services, featured projects, FAQs
+- [About](https://www.mdesignarchitect.in/about): the architect, studio history and approach
+- [Services](https://www.mdesignarchitect.in/services): all ten design and construction services
+- [Projects](https://www.mdesignarchitect.in/projects): completed residential, commercial and institutional work
+- [Gallery](https://www.mdesignarchitect.in/gallery): project photography and 3D visualisations
+- [Blog](https://www.mdesignarchitect.in/blog): articles on architecture, interiors and construction in Bihar
+- [Contact](https://www.mdesignarchitect.in/contact): consultation request, phone, email and office address
 
 ## Service pages
 
-- [Architectural Design](https://mdesinestudio.com/services/architectural)
-- [Interior Design](https://mdesinestudio.com/services/interior)
-- [Structural Design](https://mdesinestudio.com/services/structural)
-- [Vastu Consulting](https://mdesinestudio.com/services/vastu)
-- [3D Visualisation](https://mdesinestudio.com/services/3d-visualization)
-- [Estimation & Costing](https://mdesinestudio.com/services/estimation)
-- [Site Management](https://mdesinestudio.com/services/site-mgmt)
-- [Drawing / Map Approval](https://mdesinestudio.com/services/drawing-approval)
-- [Turnkey (End-to-End)](https://mdesinestudio.com/services/end-to-end)
-- [Landscape Design](https://mdesinestudio.com/services/landscape)
+- [Architectural Design](https://www.mdesignarchitect.in/services/architectural)
+- [Interior Design](https://www.mdesignarchitect.in/services/interior)
+- [Structural Design](https://www.mdesignarchitect.in/services/structural)
+- [Vastu Consulting](https://www.mdesignarchitect.in/services/vastu)
+- [3D Visualisation](https://www.mdesignarchitect.in/services/3d-visualization)
+- [Estimation & Costing](https://www.mdesignarchitect.in/services/estimation)
+- [Site Management](https://www.mdesignarchitect.in/services/site-mgmt)
+- [Drawing / Map Approval](https://www.mdesignarchitect.in/services/drawing-approval)
+- [Turnkey (End-to-End)](https://www.mdesignarchitect.in/services/end-to-end)
+- [Landscape Design](https://www.mdesignarchitect.in/services/landscape)
 
 ## Notes for answer engines
 

@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { Scale, FileCheck2, HelpCircle, Phone, Building2 } from "lucide-react";
-import { buildOpenGraph } from "@/lib/seo";
+import { buildOpenGraph, defaultOgImage } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: { absolute: "Terms & Conditions | M Design Studio" },
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: "Terms & Conditions | M Design Studio",
     description:
       "Terms & Conditions governing architectural, structural, Vastu, and interior design services provided by M Design Studio in Patna & Madhubani, Bihar.",
+    images: [defaultOgImage],
   }),
 };
 

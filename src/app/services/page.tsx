@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicesClient from "./services-client";
 import JsonLd from "@/components/seo/json-ld";
 import { servicesData } from "@/data/services-data";
-import { absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
+import { SITE_URL, absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Architectural & Interior Design Services in Bihar",
@@ -28,8 +28,8 @@ export default function ServicesPage() {
           "@id": absoluteUrl("/services#webpage"),
           url: absoluteUrl("/services"),
           name: "Architectural, Interior & Structural Design Services in Bihar",
-          isPartOf: { "@id": "https://mdesinestudio.com/#website" },
-          about: { "@id": "https://mdesinestudio.com/#organization" },
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          about: { "@id": `${SITE_URL}/#organization` },
           mainEntity: {
             "@type": "ItemList",
             itemListElement: servicesData.map((service, index) => ({

@@ -128,7 +128,7 @@ export function ogCard({
             letterSpacing: "0.5px",
           }}
         >
-          mdesinestudio.com
+          www.mdesignarchitect.in
         </span>
       </div>
     </div>

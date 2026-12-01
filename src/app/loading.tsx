@@ -40,7 +40,7 @@ export default function Loading() {
         {/* Brand Title & Tagline */}
         <div className="space-y-2">
           <h2 className="text-xl sm:text-2xl font-black tracking-wider text-white uppercase">
-            MDesine <span className="text-[#D9531E]">Studio</span>
+            M Design <span className="text-[#D9531E]">Studio</span>
           </h2>
           <p className="text-xs sm:text-sm text-slate-400 font-medium tracking-wide max-w-xs flex items-center justify-center gap-1.5">
             <span>Crafting Architectural Excellence</span>

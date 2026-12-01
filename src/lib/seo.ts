@@ -8,7 +8,7 @@ import type { Metadata } from "next";
  * metadata, sitemap and structured data all stay in sync.
  */
 
-export const SITE_URL = "https://mdesinestudio.com";
+export const SITE_URL = "https://www.mdesignarchitect.in";
 export const SITE_NAME = "M Design Studio";
 
 export const business = {
@@ -27,7 +27,7 @@ export const business = {
   longitude: 86.0722,
   openingHours: { opens: "09:00", closes: "20:00" },
   logo: "/logo.webp",
-  ogImage: "/images/hero_luxury_villa.png",
+  ogImage: "/images/m-design-studio-architecture-portfolio-bihar.jpg",
   areasServed: [
     { name: "Patna", sameAs: "https://en.wikipedia.org/wiki/Patna" },
     { name: "Madhubani", sameAs: "https://en.wikipedia.org/wiki/Madhubani,_India" },
@@ -58,21 +58,22 @@ export function buildOpenGraph(options: OpenGraphConfig): OpenGraphConfig {
   };
 }
 
-/** Default Open Graph image descriptor used by pages that don't override it. */
+/** Default Open Graph image descriptor used by the homepage and fallback pages. */
 export const defaultOgImage = {
   url: business.ogImage,
   width: 1200,
   height: 630,
-  alt: "Luxury villa designed by M Design Studio, Patna and Madhubani, Bihar",
+  alt: "M Design Studio — Luxury villa architecture and interior design portfolio in Patna and Madhubani, Bihar",
 };
 
 export const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "ArchitecturalService", "ProfessionalService"],
   "@id": `${SITE_URL}/#organization`,
-  name: "M Design Studio | Ar. Mahesh Kumar Choudhary",
-  alternateName: ["M Design Studio", "MDesine Studio", "M Design Studio Madhubani", "M Design Studio Patna"],
-  url: SITE_URL,
+  name: SITE_NAME,
+  legalName: business.legalName,
+  alternateName: ["MDesign Studio", "M Design Studio Madhubani", "M Design Studio Patna"],
+  url: `${SITE_URL}/`,
   logo: absoluteUrl(business.logo),
   image: absoluteUrl(business.ogImage),
   description:
@@ -133,8 +134,9 @@ export const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": `${SITE_URL}/#website`,
-  url: SITE_URL,
+  url: `${SITE_URL}/`,
   name: SITE_NAME,
+  alternateName: "MDesign Studio",
   description:
     "Architecture, interior design and structural engineering studio led by Empaneled Architect Ar. Mahesh Kumar Choudhary in Patna and Madhubani, Bihar.",
   inLanguage: "en-IN",

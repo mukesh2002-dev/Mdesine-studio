@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import BlogClient from "./blog-client";
 import JsonLd from "@/components/seo/json-ld";
 import { blogPosts } from "@/data/blog-posts";
-import { absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
+import { SITE_URL, absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Architecture, Interior & Construction Blog",
@@ -30,8 +30,8 @@ export default function BlogPage() {
           name: "M Design Studio Blog",
           description:
             "Architecture, interior design, Vastu and construction guides from M Design Studio, Bihar.",
-          isPartOf: { "@id": "https://mdesinestudio.com/#website" },
-          publisher: { "@id": "https://mdesinestudio.com/#organization" },
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          publisher: { "@id": `${SITE_URL}/#organization` },
           inLanguage: "en-IN",
           blogPost: blogPosts.map((post) => ({
             "@type": "BlogPosting",

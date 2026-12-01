@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import AboutClient from "./about-client";
 import JsonLd from "@/components/seo/json-ld";
-import { absoluteUrl, breadcrumbSchema, buildOpenGraph, business } from "@/lib/seo";
+import { SITE_URL, absoluteUrl, breadcrumbSchema, buildOpenGraph, business } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "About Ar. Mahesh Kumar Choudhary | Empaneled Architect",
@@ -27,16 +27,16 @@ export default function AboutPage() {
           "@id": absoluteUrl("/about#webpage"),
           url: absoluteUrl("/about"),
           name: "About M Design Studio",
-          isPartOf: { "@id": "https://mdesinestudio.com/#website" },
-          about: { "@id": "https://mdesinestudio.com/#organization" },
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          about: { "@id": `${SITE_URL}/#organization` },
           mainEntity: {
             "@type": "Person",
-            "@id": "https://mdesinestudio.com/#founder",
+            "@id": `${SITE_URL}/#founder`,
             name: business.founder,
             jobTitle: business.founderTitle,
             email: business.email,
             telephone: business.phones[0],
-            worksFor: { "@id": "https://mdesinestudio.com/#organization" },
+            worksFor: { "@id": `${SITE_URL}/#organization` },
           },
         }}
       />

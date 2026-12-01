@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ProjectsClient from "./projects-client";
 import JsonLd from "@/components/seo/json-ld";
-import { absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
+import { SITE_URL, absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Completed Architecture & Interior Projects in Bihar",
@@ -27,8 +27,8 @@ export default function ProjectsPage() {
           "@id": absoluteUrl("/projects#webpage"),
           url: absoluteUrl("/projects"),
           name: "Completed Projects by M Design Studio",
-          isPartOf: { "@id": "https://mdesinestudio.com/#website" },
-          about: { "@id": "https://mdesinestudio.com/#organization" },
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          about: { "@id": `${SITE_URL}/#organization` },
           inLanguage: "en-IN",
         }}
       />

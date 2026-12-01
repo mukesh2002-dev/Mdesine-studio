@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { ShieldCheck, Lock, HelpCircle, Mail, MapPin } from "lucide-react";
-import { buildOpenGraph } from "@/lib/seo";
+import { buildOpenGraph, defaultOgImage } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: { absolute: "Privacy Policy | M Design Studio" },
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: "Privacy Policy | M Design Studio",
     description:
       "How M Design Studio collects, uses, and protects your personal information and architectural project files.",
+    images: [defaultOgImage],
   }),
 };
 

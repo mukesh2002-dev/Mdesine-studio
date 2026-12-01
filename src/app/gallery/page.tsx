@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import GalleryClient from "./gallery-client";
 import JsonLd from "@/components/seo/json-ld";
-import { absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
+import { SITE_URL, absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Project Gallery | Architecture & Interior Work in Bihar",
@@ -27,8 +27,8 @@ export default function GalleryPage() {
           "@id": absoluteUrl("/gallery#webpage"),
           url: absoluteUrl("/gallery"),
           name: "M Design Studio Project Gallery",
-          isPartOf: { "@id": "https://mdesinestudio.com/#website" },
-          about: { "@id": "https://mdesinestudio.com/#organization" },
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          about: { "@id": `${SITE_URL}/#organization` },
           inLanguage: "en-IN",
         }}
       />

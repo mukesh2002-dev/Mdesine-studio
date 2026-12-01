@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ContactClient from "./contact-client";
 import JsonLd from "@/components/seo/json-ld";
-import { absoluteUrl, breadcrumbSchema, buildOpenGraph, business } from "@/lib/seo";
+import { SITE_URL, absoluteUrl, breadcrumbSchema, buildOpenGraph, business } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Contact Us | Architect in Patna & Madhubani",
@@ -27,11 +27,11 @@ export default function ContactPage() {
           "@id": absoluteUrl("/contact#webpage"),
           url: absoluteUrl("/contact"),
           name: "Contact M Design Studio",
-          isPartOf: { "@id": "https://mdesinestudio.com/#website" },
-          about: { "@id": "https://mdesinestudio.com/#organization" },
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          about: { "@id": `${SITE_URL}/#organization` },
           mainEntity: {
             "@type": "Organization",
-            "@id": "https://mdesinestudio.com/#organization",
+            "@id": `${SITE_URL}/#organization`,
             name: business.name,
             telephone: [...business.phones],
             email: business.email,

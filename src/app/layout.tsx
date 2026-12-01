@@ -5,12 +5,13 @@ import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
 import WhatsAppButton from "@/components/ui/whatsapp-button";
 import StructuredData from "@/components/seo/structured-data";
+import { SITE_NAME, SITE_URL, defaultOgImage } from "@/lib/seo";
 
 const googleSiteVerification =
   process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mdesinestudio.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "M Design Studio | Ar. Mahesh Kumar Choudhary - Architecture & Interior Design Bihar",
     template: "%s | M Design Studio",
@@ -33,9 +34,9 @@ export const metadata: Metadata = {
     "Rajnagar Architect",
     "Khajauli Architect",
   ],
-  authors: [{ name: "Ar. Mahesh Kumar Choudhary", url: "https://mdesinestudio.com" }],
-  creator: "M Design Studio",
-  publisher: "M Design Studio",
+  authors: [{ name: "Ar. Mahesh Kumar Choudhary", url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
   formatDetection: {
     email: true,
     address: true,
@@ -45,22 +46,21 @@ export const metadata: Metadata = {
   // A canonical of "/" here would tell Google every subpage duplicates the homepage.
   category: "Architecture & Interior Design",
   openGraph: {
-    title: "M Design Studio | Ar. Mahesh Kumar Choudhary - Architect Bihar",
+    title: "M Design Studio | Ar. Mahesh Kumar Choudhary - Architecture & Interior Design",
     description:
       "Empaneled Architect of Patna & Madhubani Municipal Corporation. Premier Architectural, Interior & Structural Design Services in Bihar.",
-    url: "https://mdesinestudio.com",
-    siteName: "M Design Studio",
-    // og:image comes from src/app/opengraph-image.tsx (real 1200x630 card).
-    // Setting images here would override that file convention.
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    images: [defaultOgImage],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "M Design Studio | Ar. Mahesh Kumar Choudhary - Architect Bihar",
+    title: "M Design Studio | Ar. Mahesh Kumar Choudhary - Architecture & Interior Design",
     description:
       "Empaneled Architect of Patna & Madhubani Municipal Corporation. Premium Architectural & Interior Design in Bihar.",
-    creator: "@mdesinestudio",
+    images: [defaultOgImage.url],
   },
   robots: {
     index: true,
