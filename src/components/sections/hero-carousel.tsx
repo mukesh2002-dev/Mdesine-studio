@@ -93,7 +93,7 @@ export default function HeroCarousel({ onOpenConsultation }: HeroCarouselProps) 
       src: "/images/hero_luxury_villa.png",
       tagline: "WELCOME TO M DESIGN STUDIO",
       title: "Designing Iconic Spaces, Building Timeless Experiences.",
-      desc: "Award-winning Architecture, Interior Design, Structural Engineering, 3D Visualization & Project Management for Luxury Villas, Commercial Buildings and Modern Homes.",
+      desc: "Award-winning Architecture, Interior Design, Structural Engineering, 3D Visualization & Project Management for Luxury Villas, Commercial Buildings and Modern Homes across Patna, Madhubani and Bihar.",
       badge: "Empaneled Architect of Patna & Madhubani Municipal Corporation",
     },
     {
@@ -232,6 +232,7 @@ export default function HeroCarousel({ onOpenConsultation }: HeroCarouselProps) 
                   alt={slide.title}
                   fill
                   priority={idx === 0}
+                  sizes="100vw"
                   className="object-cover scale-105 transition-transform duration-10000 ease-out"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-[#061224] via-[#061224]/85 to-black/40"></div>

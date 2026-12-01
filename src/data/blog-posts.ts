@@ -41,7 +41,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Discover the latest architectural trends that are redefining modern homes. From sustainable materials to smart design concepts, explore what's shaping the future across Bihar and India.",
     img: "/images/Gallery/Residential12.jpg",
     author: {
-      name: "Ar. Ar. Mahesh Kumar Choudhary",
+      name: "Ar. Mahesh Kumar Choudhary",
       role: "Chief Architect & Founder, M Design Studio",
       avatar: "/logo.webp",
       bio: "Empaneled Architect for Patna & Madhubani Municipal Corporations with over 15+ years of architectural & structural design excellence.",
@@ -89,7 +89,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Learn how minimalist interior design creates serene, functional spaces with elegance and simplicity while maximizing space and natural light.",
     img: "/images/modern_interior.png",
     author: {
-      name: "Ar. Ar. Mahesh Kumar Choudhary",
+      name: "Ar. Mahesh Kumar Choudhary",
       role: "Chief Architect & Founder, M Design Studio",
       avatar: "/logo.webp",
       bio: "Empaneled Architect for Patna & Madhubani Municipal Corporations with over 15+ years of architectural & structural design excellence.",
@@ -127,7 +127,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "A detailed guide on our construction process that ensures quality, transparency, and timely delivery for every project we undertake.",
     img: "/images/before_sketch.png",
     author: {
-      name: "Ar. Ar. Mahesh Kumar Choudhary",
+      name: "Ar. Mahesh Kumar Choudhary",
       role: "Chief Architect & Founder, M Design Studio",
       avatar: "/logo.webp",
       bio: "Empaneled Architect for Patna & Madhubani Municipal Corporations with over 15+ years of architectural & structural design excellence.",
@@ -164,7 +164,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Sustainable architecture is the need of the hour. Explore how eco-friendly design and green building practices help create a better future.",
     img: "/images/Gallery/Landscape (1).jpeg",
     author: {
-      name: "Ar. Ar. Mahesh Kumar Choudhary",
+      name: "Ar. Mahesh Kumar Choudhary",
       role: "Chief Architect & Founder, M Design Studio",
       avatar: "/logo.webp",
       bio: "Empaneled Architect for Patna & Madhubani Municipal Corporations with over 15+ years of architectural & structural design excellence.",
@@ -197,7 +197,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Learn how well-designed commercial spaces can boost productivity, enhance employee well-being, and reflect your brand identity.",
     img: "/images/Gallery/Commercial3.jpeg",
     author: {
-      name: "Ar. Ar. Mahesh Kumar Choudhary",
+      name: "Ar. Mahesh Kumar Choudhary",
       role: "Chief Architect & Founder, M Design Studio",
       avatar: "/logo.webp",
       bio: "Empaneled Architect for Patna & Madhubani Municipal Corporations with over 15+ years of architectural & structural design excellence.",

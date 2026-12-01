@@ -3,9 +3,10 @@ import Link from "next/link";
 import { Scale, FileCheck2, HelpCircle, Phone, Building2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | M Design Studio - Ar. Mahesh Kumar Choudhary",
+  title: { absolute: "Terms & Conditions | M Design Studio" },
   description:
     "Terms & Conditions governing architectural, structural, Vastu, and interior design services provided by M Design Studio (Empaneled Architect Patna & Madhubani).",
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsAndConditionsPage() {

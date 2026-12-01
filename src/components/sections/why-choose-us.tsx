@@ -74,8 +74,9 @@ export default function WhyChooseUs() {
             <div className="relative h-48 rounded-xl overflow-hidden border border-slate-200 shadow-md">
               <Image
                 src="/images/modern_interior.png"
-                alt="Modern Living Room Interior Design"
+                alt="Modern living room interior design by M Design Studio"
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>

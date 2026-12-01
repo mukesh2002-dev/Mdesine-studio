@@ -39,9 +39,10 @@ export default function Footer() {
             <Link href="/" className="inline-block group focus:outline-none focus:ring-2 focus:ring-[#D9531E] rounded-lg">
               <div className="relative h-12 w-52 sm:h-14 sm:w-60 lg:h-16 lg:w-64 transition-transform group-hover:scale-105">
                 <Image
-                  src="/logo.svg"
-                  alt="M Design Studio Logo"
+                  src="/logo.webp"
+                  alt="M Design Studio logo"
                   fill
+                  sizes="256px"
                   className="object-contain object-left"
                 />
               </div>
@@ -138,14 +139,16 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2.5 text-sm font-medium text-slate-300">
               {[
-                { href: "/services#architectural", label: "Architectural Design" },
-                { href: "/services#interior", label: "Interior Design" },
-                { href: "/services#structural", label: "Structural Design" },
-                { href: "/services#vastu", label: "Vastu Consulting" },
-                { href: "/services#3d-visualization", label: "3D Visualisation" },
-                { href: "/services#estimation", label: "Estimation & Costing" },
-                { href: "/services#site-mgmt", label: "Site Management" },
-                { href: "/services#drawing-approval", label: "Drawing Approval" },
+                { href: "/services/architectural", label: "Architectural Design" },
+                { href: "/services/interior", label: "Interior Design" },
+                { href: "/services/structural", label: "Structural Design" },
+                { href: "/services/vastu", label: "Vastu Consulting" },
+                { href: "/services/3d-visualization", label: "3D Visualisation" },
+                { href: "/services/estimation", label: "Estimation & Costing" },
+                { href: "/services/site-mgmt", label: "Site Management" },
+                { href: "/services/drawing-approval", label: "Drawing Approval" },
+                { href: "/services/end-to-end", label: "Turnkey Services" },
+                { href: "/services/landscape", label: "Landscape Design" },
               ].map((service) => (
                 <li key={service.href}>
                   <Link 

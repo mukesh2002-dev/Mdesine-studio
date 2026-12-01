@@ -49,9 +49,10 @@ export default function BeforeAfterSlider({
       <div className="absolute inset-0 w-full h-full">
         <Image
           src={afterImage}
-          alt="After finished building render"
+          alt="After: finished building render"
           fill
           priority
+          sizes="(max-width: 1024px) 100vw, 50vw"
           className="object-cover"
         />
         <div className="absolute top-4 right-4 bg-[#D9531E] text-white text-xs font-black uppercase tracking-wider px-3 py-1 rounded shadow-md z-10">
@@ -67,9 +68,10 @@ export default function BeforeAfterSlider({
         <div className="relative w-full h-full min-w-full">
           <Image
             src={beforeImage}
-            alt="Before 3D architectural blueprint draft"
+            alt="Before: 3D architectural blueprint draft"
             fill
             priority
+            sizes="(max-width: 1024px) 100vw, 50vw"
             className="object-cover"
           />
           <div className="absolute top-4 left-4 bg-[#061224] text-white text-xs font-black uppercase tracking-wider px-3 py-1 rounded shadow-md border border-slate-700 z-10">

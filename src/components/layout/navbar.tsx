@@ -17,14 +17,16 @@ const navLinks = [
     label: "Services", 
     hasDropdown: true,
     subLinks: [
-      { href: "/services#architectural", label: "Architectural Design" },
-      { href: "/services#interior", label: "Interior Design" },
-      { href: "/services#structural", label: "Structural Design" },
-      { href: "/services#vastu", label: "Vastu Consulting" },
-      { href: "/services#3d-visualization", label: "3D Visualisation" },
-      { href: "/services#estimation", label: "Estimation & Costing" },
-      { href: "/services#site-mgmt", label: "Site Management" },
-      { href: "/services#drawing-approval", label: "Drawing Approval" },
+      { href: "/services/architectural", label: "Architectural Design" },
+      { href: "/services/interior", label: "Interior Design" },
+      { href: "/services/structural", label: "Structural Design" },
+      { href: "/services/vastu", label: "Vastu Consulting" },
+      { href: "/services/3d-visualization", label: "3D Visualisation" },
+      { href: "/services/estimation", label: "Estimation & Costing" },
+      { href: "/services/site-mgmt", label: "Site Management" },
+      { href: "/services/drawing-approval", label: "Drawing Approval" },
+      { href: "/services/end-to-end", label: "Turnkey Services" },
+      { href: "/services/landscape", label: "Landscape Design" },
     ]
   },
   { href: "/projects", label: "Projects" },
@@ -48,9 +50,10 @@ export default function Navbar() {
             <Link href="/" className="flex items-center group shrink-0 pr-6">
               <div className="relative h-14 sm:h-16 w-52 sm:w-64 scale-[1.45] origin-left transition-transform group-hover:scale-[1.5]">
                 <Image
-                  src="/logo.svg"
-                  alt="M Design Studio Logo"
+                  src="/logo.webp"
+                  alt="M Design Studio logo"
                   fill
+                  sizes="256px"
                   className="object-contain object-left"
                   priority
                 />
@@ -121,9 +124,10 @@ export default function Navbar() {
                       <Link href="/" onClick={() => setIsOpen(false)} className="flex items-center">
                         <div className="relative h-16 sm:h-18 w-60 sm:w-72">
                           <Image
-                            src="/logo.svg"
-                            alt="M Design Studio Logo"
+                            src="/logo.webp"
+                            alt="M Design Studio logo"
                             fill
+                            sizes="256px"
                             className="object-contain object-left"
                             priority
                           />

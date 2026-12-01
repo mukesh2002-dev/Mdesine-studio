@@ -38,23 +38,17 @@ export const metadata: Metadata = {
     address: true,
     telephone: true,
   },
-  alternates: {
-    canonical: "/",
-  },
+  // No site-wide canonical: each page sets its own self-referencing canonical.
+  // A canonical of "/" here would tell Google every subpage duplicates the homepage.
+  category: "Architecture & Interior Design",
   openGraph: {
     title: "M Design Studio | Ar. Mahesh Kumar Choudhary - Architect Bihar",
     description:
       "Empaneled Architect of Patna & Madhubani Municipal Corporation. Premier Architectural, Interior & Structural Design Services in Bihar.",
     url: "https://mdesinestudio.com",
     siteName: "M Design Studio",
-    images: [
-      {
-        url: "/images/hero_luxury_villa.png",
-        width: 1200,
-        height: 630,
-        alt: "M Design Studio Architecture & Interior Design",
-      },
-    ],
+    // og:image comes from src/app/opengraph-image.tsx (real 1200x630 card).
+    // Setting images here would override that file convention.
     locale: "en_IN",
     type: "website",
   },
@@ -63,7 +57,6 @@ export const metadata: Metadata = {
     title: "M Design Studio | Ar. Mahesh Kumar Choudhary - Architect Bihar",
     description:
       "Empaneled Architect of Patna & Madhubani Municipal Corporation. Premium Architectural & Interior Design in Bihar.",
-    images: ["/images/hero_luxury_villa.png"],
     creator: "@mdesinestudio",
   },
   robots: {

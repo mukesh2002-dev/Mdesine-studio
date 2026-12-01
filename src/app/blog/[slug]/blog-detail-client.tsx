@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useParams, useRouter } from "next/navigation";
+import { useParams } from "next/navigation";
 import {
   Calendar,
   Clock,
@@ -26,7 +26,6 @@ import { blogPosts } from "@/data/blog-posts";
 
 export default function BlogDetailPage() {
   const params = useParams();
-  const router = useRouter();
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isCopied, setIsCopied] = useState(false);
   const [commentName, setCommentName] = useState("");
@@ -46,8 +45,8 @@ export default function BlogDetailPage() {
     },
   ]);
 
-  const postId = Number(params?.id) || 1;
-  const post = blogPosts.find((p) => p.id === postId) || blogPosts[0];
+  const slug = (params?.slug as string) || blogPosts[0].slug;
+  const post = blogPosts.find((p) => p.slug === slug) || blogPosts[0];
 
   const relatedPosts = blogPosts.filter((p) => p.id !== post.id).slice(0, 3);
 
@@ -88,6 +87,7 @@ export default function BlogDetailPage() {
             alt={post.title}
             fill
             priority
+            sizes="100vw"
             className="object-cover opacity-20 blur-sm"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#061224] via-[#061224]/90 to-[#061224]/80"></div>
@@ -139,7 +139,13 @@ export default function BlogDetailPage() {
           <div className="flex items-center justify-between pt-4 border-t border-slate-800/80">
             <div className="flex items-center gap-3">
               <div className="relative w-11 h-11 rounded-full overflow-hidden bg-white border-2 border-[#D9531E]">
-                <Image src={post.author.avatar} alt={post.author.name} fill className="object-contain p-1" />
+                <Image
+                  src={post.author.avatar}
+                  alt={post.author.name}
+                  fill
+                  sizes="44px"
+                  className="object-contain p-1"
+                />
               </div>
               <div>
                 <h3 className="text-sm font-bold text-white flex items-center gap-1.5">
@@ -189,7 +195,7 @@ export default function BlogDetailPage() {
                 src={post.img}
                 alt={post.title}
                 fill
-                priority
+                sizes="(max-width: 1024px) 100vw, 66vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
@@ -247,7 +253,13 @@ export default function BlogDetailPage() {
                 {/* Section Image Feature */}
                 {sec.image && (
                   <div className="relative h-64 sm:h-80 w-full rounded-xl overflow-hidden my-4 border border-slate-200 shadow">
-                    <Image src={sec.image} alt={sec.heading} fill className="object-cover" />
+                    <Image
+                      src={sec.image}
+                      alt={sec.heading}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 66vw"
+                      className="object-cover"
+                    />
                   </div>
                 )}
 
@@ -279,7 +291,13 @@ export default function BlogDetailPage() {
             {/* Author Profile Bio Card */}
             <div className="bg-[#061224] text-white p-6 sm:p-8 rounded-2xl border border-slate-800 shadow-xl flex flex-col sm:flex-row items-center gap-6">
               <div className="relative w-24 h-24 rounded-2xl overflow-hidden bg-white border-2 border-[#D9531E] shrink-0 p-1">
-                <Image src={post.author.avatar} alt={post.author.name} fill className="object-contain" />
+                <Image
+                  src={post.author.avatar}
+                  alt={post.author.name}
+                  fill
+                  sizes="96px"
+                  className="object-contain"
+                />
               </div>
               <div className="space-y-2 text-center sm:text-left flex-1">
                 <span className="text-[10px] bg-[#D9531E] text-white px-2.5 py-0.5 rounded font-black uppercase tracking-wider">
@@ -416,12 +434,18 @@ export default function BlogDetailPage() {
               <div className="space-y-4">
                 {relatedPosts.map((rel) => (
                   <Link
-                    key={rel.id}
-                    href={`/blog/${rel.id}`}
+                    key={rel.slug}
+                    href={`/blog/${rel.slug}`}
                     className="flex items-center gap-3 group cursor-pointer"
                   >
                     <div className="relative w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-slate-100">
-                      <Image src={rel.img} alt={rel.title} fill className="object-cover group-hover:scale-105 transition-transform" />
+                      <Image
+                        src={rel.img}
+                        alt={rel.title}
+                        fill
+                        sizes="64px"
+                        className="object-cover group-hover:scale-105 transition-transform"
+                      />
                     </div>
                     <div className="space-y-1">
                       <span className="text-[9px] bg-orange-100 text-[#D9531E] font-black uppercase px-2 py-0.5 rounded">
@@ -461,13 +485,19 @@ export default function BlogDetailPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {relatedPosts.map((rPost) => (
-              <div
-                key={rPost.id}
-                onClick={() => router.push(`/blog/${rPost.id}`)}
-                className="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition-all cursor-pointer group"
+              <Link
+                key={rPost.slug}
+                href={`/blog/${rPost.slug}`}
+                className="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition-all group block"
               >
                 <div className="relative h-48 w-full overflow-hidden">
-                  <Image src={rPost.img} alt={rPost.title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <Image
+                    src={rPost.img}
+                    alt={rPost.title}
+                    fill
+                    sizes="(max-width: 640px) 100vw, 33vw"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
                   <span className="absolute top-3 left-3 bg-[#061224] text-white text-[10px] font-black uppercase px-2.5 py-1 rounded">
                     {rPost.category}
                   </span>
@@ -482,7 +512,7 @@ export default function BlogDetailPage() {
                     <ArrowRight className="w-3 h-3" />
                   </span>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

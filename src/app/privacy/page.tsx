@@ -3,9 +3,10 @@ import Link from "next/link";
 import { ShieldCheck, Lock, HelpCircle, Mail, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | M Design Studio - Ar. Mahesh Kumar Choudhary",
+  title: { absolute: "Privacy Policy | M Design Studio" },
   description:
     "Privacy Policy for M Design Studio. Learn how we collect, use, and protect your personal information, architectural project data, and communications.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPolicyPage() {

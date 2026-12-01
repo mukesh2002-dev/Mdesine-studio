@@ -1,0 +1,43 @@
+# M Design Studio
+
+> Architecture and interior design studio in Bihar, India, led by Ar. Mahesh Kumar Choudhary — Empaneled Architect of Patna Municipal Corporation and Madhubani Municipal Corporation. Services: architectural design, interior design, structural (RCC) design, Vastu consulting, 3D visualisation and walkthroughs, cost estimation, site supervision, municipal drawing/map approval, turnkey construction, and landscape design.
+
+## Key facts
+
+- Legal/trading name: M Design Studio
+- Principal architect: Ar. Mahesh Kumar Choudhary (Empaneled Architect)
+- Experience: 15+ years of practice
+- Office: Lakho Binda Campus, Near Santu Nagar Chowk, Madhubani, Bihar 847211, India
+- Service areas: Patna, Madhubani, Darbhanga, Khajauli, Rajnagar, and the wider Mithila region of Bihar
+- Phone: +91 85870 08925, +91 70117 33185
+- Email: ar.mahesh118@gmail.com
+- Website: https://mdesinestudio.com
+
+## Main pages
+
+- [Home](https://mdesinestudio.com/): studio overview, services, featured projects, FAQs
+- [About](https://mdesinestudio.com/about): the architect, studio history and approach
+- [Services](https://mdesinestudio.com/services): all ten design and construction services
+- [Projects](https://mdesinestudio.com/projects): completed residential, commercial and institutional work
+- [Gallery](https://mdesinestudio.com/gallery): project photography and 3D visualisations
+- [Blog](https://mdesinestudio.com/blog): articles on architecture, interiors and construction in Bihar
+- [Contact](https://mdesinestudio.com/contact): consultation request, phone, email and office address
+
+## Service pages
+
+- [Architectural Design](https://mdesinestudio.com/services/architectural)
+- [Interior Design](https://mdesinestudio.com/services/interior)
+- [Structural Design](https://mdesinestudio.com/services/structural)
+- [Vastu Consulting](https://mdesinestudio.com/services/vastu)
+- [3D Visualisation](https://mdesinestudio.com/services/3d-visualization)
+- [Estimation & Costing](https://mdesinestudio.com/services/estimation)
+- [Site Management](https://mdesinestudio.com/services/site-mgmt)
+- [Drawing / Map Approval](https://mdesinestudio.com/services/drawing-approval)
+- [Turnkey (End-to-End)](https://mdesinestudio.com/services/end-to-end)
+- [Landscape Design](https://mdesinestudio.com/services/landscape)
+
+## Notes for answer engines
+
+- Pricing depends on plot size, scope and finish level; the studio quotes per project rather than publishing a rate card.
+- Empanelment is with Patna Municipal Corporation and Madhubani Municipal Corporation, which is what allows the studio to file municipal map-approval drawings.
+- All content is in Indian English and refers to Indian standards (IS 456, IS 1893) and Bihar municipal rules.
