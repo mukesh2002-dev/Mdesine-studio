@@ -6,6 +6,9 @@ import Footer from "@/components/layout/footer";
 import WhatsAppButton from "@/components/ui/whatsapp-button";
 import StructuredData from "@/components/seo/structured-data";
 
+const googleSiteVerification =
+  process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://mdesinestudio.com"),
   title: {
@@ -70,10 +73,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  icons: {
-    icon: "/favicon.ico",
-    apple: "/logo.webp",
-  },
+  ...(googleSiteVerification
+    ? { verification: { google: googleSiteVerification } }
+    : {}),
   other: {
     "geo.region": "IN-BR",
     "geo.placename": "Madhubani, Patna, Bihar, India",

@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+
 /**
  * Central SEO configuration and JSON-LD schema builders.
  *
@@ -39,6 +41,21 @@ export const business = {
 /** Absolute URL for a site-relative path. */
 export function absoluteUrl(path = "/"): string {
   return new URL(path, SITE_URL).toString();
+}
+
+export type OpenGraphConfig = NonNullable<Metadata["openGraph"]>;
+
+/**
+ * Shared Open Graph base fields so child pages that override `openGraph`
+ * keep `siteName`, `locale`, and `type` despite Next.js shallow metadata merging.
+ */
+export function buildOpenGraph(options: OpenGraphConfig): OpenGraphConfig {
+  return {
+    siteName: SITE_NAME,
+    locale: "en_IN",
+    type: "website",
+    ...options,
+  };
 }
 
 /** Default Open Graph image descriptor used by pages that don't override it. */

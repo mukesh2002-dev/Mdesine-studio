@@ -4,7 +4,7 @@ import ServiceDetailClient from "./service-detail-client";
 import JsonLd from "@/components/seo/json-ld";
 import { servicesData } from "@/data/services-data";
 import { serviceMetaDescriptions } from "@/data/service-seo";
-import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/seo";
+import { breadcrumbSchema, buildOpenGraph, faqSchema, serviceSchema } from "@/lib/seo";
 
 type PageProps = {
   params: Promise<{ id: string }>;
@@ -32,12 +32,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title,
     description,
     alternates: { canonical: `/services/${service.slug}` },
-    openGraph: {
+    openGraph: buildOpenGraph({
       type: "website",
       url: `/services/${service.slug}`,
       title,
       description,
-    },
+    }),
   };
 }
 

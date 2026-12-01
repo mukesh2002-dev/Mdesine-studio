@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import BlogDetailClient from "./blog-detail-client";
 import JsonLd from "@/components/seo/json-ld";
 import { blogPosts } from "@/data/blog-posts";
-import { articleSchema, breadcrumbSchema } from "@/lib/seo";
+import { articleSchema, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     alternates: { canonical: `/blog/${post.slug}` },
     keywords: post.tags,
     authors: [{ name: post.author.name }],
-    openGraph: {
+    openGraph: buildOpenGraph({
       type: "article",
       url: `/blog/${post.slug}`,
       title: post.title,
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       publishedTime: new Date(post.date).toISOString(),
       authors: [post.author.name],
       tags: post.tags,
-    },
+    }),
   };
 }
 

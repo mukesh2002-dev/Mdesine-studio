@@ -47,14 +47,14 @@ export default function Navbar() {
           <div className="flex h-20 items-center justify-between gap-2 xl:gap-4 overflow-visible">
             
             {/* Logo */}
-            <Link href="/" className="flex items-center group shrink-0 pr-6">
-              <div className="relative h-14 sm:h-16 w-52 sm:w-64 scale-[1.45] origin-left transition-transform group-hover:scale-[1.5]">
+            <Link href="/" className="flex items-center shrink-0 pr-6">
+              <div className="relative h-12 w-40 sm:h-14 sm:w-52">
                 <Image
                   src="/logo.webp"
                   alt="M Design Studio logo"
                   fill
-                  sizes="256px"
-                  className="object-contain object-left"
+                  sizes="(max-width: 639px) 160px, 208px"
+                  className="object-cover object-[center_44%]"
                   priority
                 />
               </div>
@@ -122,13 +122,13 @@ export default function Navbar() {
                     {/* Header */}
                     <div className="flex items-center justify-between pb-4 border-b border-slate-100">
                       <Link href="/" onClick={() => setIsOpen(false)} className="flex items-center">
-                        <div className="relative h-16 sm:h-18 w-60 sm:w-72">
+                        <div className="relative h-14 w-44 sm:h-16 sm:w-52">
                           <Image
                             src="/logo.webp"
                             alt="M Design Studio logo"
                             fill
-                            sizes="256px"
-                            className="object-contain object-left"
+                            sizes="(max-width: 639px) 176px, 208px"
+                            className="object-cover object-[center_44%]"
                             priority
                           />
                         </div>

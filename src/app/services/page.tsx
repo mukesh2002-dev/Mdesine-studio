@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import ServicesClient from "./services-client";
 import JsonLd from "@/components/seo/json-ld";
 import { servicesData } from "@/data/services-data";
-import { absoluteUrl, breadcrumbSchema } from "@/lib/seo";
+import { absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Architectural & Interior Design Services in Bihar",
   description:
     "Architectural, interior, structural, Vastu, 3D visualisation, estimation, site supervision, map approval, turnkey and landscape design in Bihar.",
   alternates: { canonical: "/services" },
-  openGraph: {
+  openGraph: buildOpenGraph({
     url: "/services",
     title: "Design Services in Patna & Madhubani | M Design Studio",
     description:
       "Architectural, interior, structural, Vastu, 3D visualisation, estimation, site management, map approval, turnkey and landscape design services across Bihar.",
-  },
+  }),
 };
 
 export default function ServicesPage() {

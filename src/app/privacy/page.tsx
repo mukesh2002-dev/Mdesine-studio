@@ -1,12 +1,19 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { ShieldCheck, Lock, HelpCircle, Mail, MapPin } from "lucide-react";
+import { buildOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: { absolute: "Privacy Policy | M Design Studio" },
   description:
     "Privacy Policy for M Design Studio. Learn how we collect, use, and protect your personal information, architectural project data, and communications.",
   alternates: { canonical: "/privacy" },
+  openGraph: buildOpenGraph({
+    url: "/privacy",
+    title: "Privacy Policy | M Design Studio",
+    description:
+      "How M Design Studio collects, uses, and protects your personal information and architectural project files.",
+  }),
 };
 
 export default function PrivacyPolicyPage() {

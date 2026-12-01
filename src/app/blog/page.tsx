@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import BlogClient from "./blog-client";
 import JsonLd from "@/components/seo/json-ld";
 import { blogPosts } from "@/data/blog-posts";
-import { absoluteUrl, breadcrumbSchema } from "@/lib/seo";
+import { absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Architecture, Interior & Construction Blog",
   description:
     "Practical guides from M Design Studio on architecture trends, interior design, Vastu planning, sustainable building, construction stages and municipal map approval in Bihar.",
   alternates: { canonical: "/blog" },
-  openGraph: {
+  openGraph: buildOpenGraph({
     url: "/blog",
     title: "Architecture & Interior Design Blog | M Design Studio",
     description:
       "Design, construction and Vastu insights for homeowners and builders in Patna, Madhubani, Darbhanga and across Bihar.",
-  },
+  }),
 };
 
 export default function BlogPage() {

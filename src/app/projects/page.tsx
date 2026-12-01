@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
 import ProjectsClient from "./projects-client";
 import JsonLd from "@/components/seo/json-ld";
-import { absoluteUrl, breadcrumbSchema } from "@/lib/seo";
+import { absoluteUrl, breadcrumbSchema, buildOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Completed Architecture & Interior Projects in Bihar",
   description:
     "Featured residential villas, commercial complexes and institutional buildings designed and delivered by M Design Studio in Patna and across Bihar.",
   alternates: { canonical: "/projects" },
-  openGraph: {
+  openGraph: buildOpenGraph({
     url: "/projects",
     title: "Completed Architecture Projects in Bihar | M Design Studio",
     description:
       "Residential, commercial and institutional projects designed by Empaneled Architect Ar. Mahesh Kumar Choudhary.",
-  },
+  }),
 };
 
 export default function ProjectsPage() {
